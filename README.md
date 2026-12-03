@@ -1,7 +1,7 @@
 ## Currently Working On
 
 <!-- RECENT:START -->
-- **[Best-Capstone-Team-org/Sojourn-Lockheed-Martin](https://github.com/Best-Capstone-Team-org/Sojourn-Lockheed-Martin)**: Lockheed Martin Sojourn Project for student capstone _(Go · updated today)_
-- **[back2sqr1/simulated_kalman](https://github.com/back2sqr1/simulated_kalman)** _(C++ · updated 6 days ago)_
-- **[TAMU-Capstone/sojourn](https://github.com/TAMU-Capstone/sojourn)** _(C · updated 16 days ago)_
+- **[Best-Capstone-Team-org/Sojourn-Lockheed-Martin](https://github.com/Best-Capstone-Team-org/Sojourn-Lockheed-Martin)**: Lockheed Martin Sojourn Project for student capstone _(Go · updated yesterday)_
+- **[back2sqr1/simulated_kalman](https://github.com/back2sqr1/simulated_kalman)** _(C++ · updated 7 days ago)_
+- **[TAMU-Capstone/sojourn](https://github.com/TAMU-Capstone/sojourn)** _(C · updated 17 days ago)_
 <!-- RECENT:END -->
