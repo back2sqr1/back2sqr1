@@ -1,7 +1,7 @@
 ## Currently Working On
 
 <!-- RECENT:START -->
-- **[back2sqr1/question-to-bdd-site](https://github.com/back2sqr1/question-to-bdd-site)**: Ask a robot to find something out: a question and a world become a decision diagram _(Python · updated 3 days ago)_
-- **[Best-Capstone-Team-org/Sojourn-Lockheed-Martin](https://github.com/Best-Capstone-Team-org/Sojourn-Lockheed-Martin)**: Lockheed Martin Sojourn Project for student capstone _(Go · updated 25 days ago)_
-- **[back2sqr1/simulated_kalman](https://github.com/back2sqr1/simulated_kalman)** _(C++ · updated 1 month ago)_
+- **[back2sqr1/evolutionary_hands](https://github.com/back2sqr1/evolutionary_hands)**: playing around with evolution algorithms _(JavaScript · updated today)_
+- **[back2sqr1/intelligent-search-animation](https://github.com/back2sqr1/intelligent-search-animation)**: Six graph searches running side by side as a living poster _(HTML · updated today)_
+- **[back2sqr1/question-to-bdd-site](https://github.com/back2sqr1/question-to-bdd-site)**: Ask a robot to find something out: a question and a world become a decision diagram _(Python · updated 4 days ago)_
 <!-- RECENT:END -->
